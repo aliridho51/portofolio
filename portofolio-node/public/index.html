@@ -22,83 +22,83 @@
     </script>
     <script src="https://unpkg.com/lucide@latest"></script>
 </head>
-<body class="bg-slate-950 text-slate-200 font-sans antialiased selection:bg-indigo-500 selection:text-white">
+<body class="bg-neutral-50 text-neutral-800 font-sans antialiased selection:bg-blue-800 selection:text-white">
 
     <!-- NAVBAR -->
-    <header class="fixed top-0 left-0 w-full bg-slate-950/90 backdrop-blur border-b border-slate-800/80 z-50">
+    <header class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur border-b border-neutral-200 z-50">
         <div class="max-w-5xl mx-auto px-6 h-16 flex justify-between items-center">
-            <a href="#" class="text-base font-bold text-white tracking-tight whitespace-nowrap">
+            <a href="#" class="text-base font-bold text-neutral-900 tracking-tight whitespace-nowrap">
                 Rifqy Ali Ridho
             </a>
 
             <!-- Desktop Navigation -->
-            <nav class="hidden md:flex items-center gap-7 text-sm text-slate-300">
-                <a href="#about" class="hover:text-white transition">Profil</a>
-                <a href="#experience" class="hover:text-white transition">Pengalaman</a>
-                <a href="#projects" class="hover:text-white transition">Proyek</a>
-                <a href="#skills" class="hover:text-white transition">Keahlian</a>
-                <a href="#education" class="hover:text-white transition">Pendidikan</a>
-                <a href="#contact" class="hover:text-white transition">Kontak</a>
+            <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-neutral-600">
+                <a href="#about" class="hover:text-blue-800 transition">Profil</a>
+                <a href="#experience" class="hover:text-blue-800 transition">Pengalaman</a>
+                <a href="#projects" class="hover:text-blue-800 transition">Proyek</a>
+                <a href="#skills" class="hover:text-blue-800 transition">Keahlian</a>
+                <a href="#education" class="hover:text-blue-800 transition">Pendidikan</a>
+                <a href="#contact" class="hover:text-blue-800 transition">Kontak</a>
             </nav>
 
             <!-- Mobile Menu Button -->
-            <button id="mobile-menu-btn" class="md:hidden text-slate-300 hover:text-white p-2 -mr-2" aria-label="Menu">
+            <button id="mobile-menu-btn" class="md:hidden text-neutral-600 hover:text-neutral-900 p-2 -mr-2" aria-label="Menu">
                 <i data-lucide="menu" class="w-5 h-5"></i>
             </button>
         </div>
 
         <!-- Mobile Navigation -->
-        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-6 py-4 space-y-2 text-sm">
-            <a href="#about" class="mobile-nav-link block py-1.5 text-slate-300 hover:text-white">Profil</a>
-            <a href="#experience" class="mobile-nav-link block py-1.5 text-slate-300 hover:text-white">Pengalaman</a>
-            <a href="#projects" class="mobile-nav-link block py-1.5 text-slate-300 hover:text-white">Proyek</a>
-            <a href="#skills" class="mobile-nav-link block py-1.5 text-slate-300 hover:text-white">Keahlian</a>
-            <a href="#education" class="mobile-nav-link block py-1.5 text-slate-300 hover:text-white">Pendidikan</a>
-            <a href="#contact" class="mobile-nav-link block py-1.5 text-slate-300 hover:text-white">Kontak</a>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-neutral-200 px-6 py-4 space-y-2 text-sm font-medium">
+            <a href="#about" class="mobile-nav-link block py-1.5 text-neutral-600 hover:text-blue-800">Profil</a>
+            <a href="#experience" class="mobile-nav-link block py-1.5 text-neutral-600 hover:text-blue-800">Pengalaman</a>
+            <a href="#projects" class="mobile-nav-link block py-1.5 text-neutral-600 hover:text-blue-800">Proyek</a>
+            <a href="#skills" class="mobile-nav-link block py-1.5 text-neutral-600 hover:text-blue-800">Keahlian</a>
+            <a href="#education" class="mobile-nav-link block py-1.5 text-neutral-600 hover:text-blue-800">Pendidikan</a>
+            <a href="#contact" class="mobile-nav-link block py-1.5 text-neutral-600 hover:text-blue-800">Kontak</a>
         </div>
     </header>
 
     <main class="max-w-5xl mx-auto px-6">
 
         <!-- HERO / PROFIL -->
-        <section id="about" class="pt-28 pb-20 md:pt-36 md:pb-24 border-b border-slate-800/80">
+        <section id="about" class="pt-28 pb-20 md:pt-36 md:pb-24 border-b border-neutral-200">
             <div class="grid md:grid-cols-12 gap-10 items-center">
                 <div class="md:col-span-8">
-                    <p class="text-sm font-medium text-indigo-400 mb-2">Web Developer &amp; IT Support • S1 Sistem Informasi</p>
-                    <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white tracking-tight mb-5">
+                    <p class="text-sm font-semibold text-blue-800 mb-2">Web Developer &amp; IT Support • S1 Sistem Informasi</p>
+                    <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-neutral-900 tracking-tight mb-5">
                         Rifqy Ali Ridho
                     </h1>
-                    <p class="text-slate-300 text-base leading-relaxed mb-6">
+                    <p class="text-neutral-600 text-base leading-relaxed mb-6">
                         Lulusan S1 Sistem Informasi Universitas Pesantren Tinggi Darul Ulum Jombang dengan kompetensi di bidang pengembangan aplikasi web, pengelolaan basis data, serta pemeliharaan dan pemecahan masalah sistem (troubleshooting). Berpengalaman membangun sistem berbasis PHP, Python, dan JavaScript (Laravel, CodeIgniter, Next.js) serta menangani optimalisasi, debugging, dan dukungan operasional website instansi pemerintah.
                     </p>
 
                     <!-- Action Buttons -->
                     <div class="flex flex-wrap items-center gap-3 mb-8">
-                        <a href="https://drive.google.com/file/d/1kEy5Tkzh-Y2h-loozMx1w0V1A4iP9fU7/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold rounded-lg transition whitespace-nowrap">
+                        <a href="https://drive.google.com/file/d/1kEy5Tkzh-Y2h-loozMx1w0V1A4iP9fU7/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-800 hover:bg-blue-900 text-white text-sm font-semibold rounded-lg shadow-sm transition whitespace-nowrap">
                             <i data-lucide="file-text" class="w-4 h-4"></i>
                             <span>Lihat CV</span>
                         </a>
-                        <a href="#projects" class="inline-flex items-center gap-2 px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 text-sm font-medium rounded-lg transition whitespace-nowrap">
+                        <a href="#projects" class="inline-flex items-center gap-2 px-5 py-2.5 bg-white hover:bg-neutral-100 text-neutral-800 border border-neutral-300 text-sm font-medium rounded-lg transition whitespace-nowrap">
                             <span>Lihat Proyek</span>
                         </a>
                     </div>
 
                     <!-- Quick Info -->
-                    <div class="flex flex-wrap gap-y-2 gap-x-5 text-xs text-slate-400">
+                    <div class="flex flex-wrap gap-y-2 gap-x-5 text-xs text-neutral-600">
                         <span class="inline-flex items-center gap-1.5">
-                            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-slate-500"></i>
+                            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-neutral-400"></i>
                             Rembang, Jawa Tengah
                         </span>
-                        <a href="mailto:alirifqy85@gmail.com" class="inline-flex items-center gap-1.5 hover:text-slate-200 transition">
-                            <i data-lucide="mail" class="w-3.5 h-3.5 text-slate-500"></i>
+                        <a href="mailto:alirifqy85@gmail.com" class="inline-flex items-center gap-1.5 hover:text-blue-800 transition">
+                            <i data-lucide="mail" class="w-3.5 h-3.5 text-neutral-400"></i>
                             alirifqy85@gmail.com
                         </a>
-                        <a href="https://wa.me/6285712159280" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-slate-200 transition">
-                            <i data-lucide="phone" class="w-3.5 h-3.5 text-slate-500"></i>
+                        <a href="https://wa.me/6285712159280" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-blue-800 transition">
+                            <i data-lucide="phone" class="w-3.5 h-3.5 text-neutral-400"></i>
                             (+62) 857-1215-9280
                         </a>
-                        <a href="https://github.com/aliridho51" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-slate-200 transition">
-                            <i data-lucide="github" class="w-3.5 h-3.5 text-slate-500"></i>
+                        <a href="https://github.com/aliridho51" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-blue-800 transition">
+                            <i data-lucide="github" class="w-3.5 h-3.5 text-neutral-400"></i>
                             github.com/aliridho51
                         </a>
                     </div>
@@ -106,11 +106,11 @@
 
                 <!-- Foto Profil -->
                 <div class="md:col-span-4 flex justify-center md:justify-end">
-                    <div class="w-56 sm:w-64 aspect-[3/4] rounded-2xl overflow-hidden border border-slate-800 bg-slate-900 shadow-lg">
+                    <div class="w-56 sm:w-64 aspect-[3/4] rounded-2xl overflow-hidden border border-neutral-200 bg-white p-1.5 shadow-sm">
                         <img
                             src="/images/profile.jpg"
                             alt="Rifqy Ali Ridho"
-                            class="w-full h-full object-cover object-top"
+                            class="w-full h-full object-cover object-top rounded-xl"
                         >
                     </div>
                 </div>
@@ -118,20 +118,20 @@
         </section>
 
         <!-- PENGALAMAN KERJA -->
-        <section id="experience" class="py-16 md:py-20 border-b border-slate-800/80">
-            <h2 class="text-2xl font-bold text-white tracking-tight mb-8">Pengalaman Kerja</h2>
+        <section id="experience" class="py-16 md:py-20 border-b border-neutral-200">
+            <h2 class="text-2xl font-bold text-neutral-900 tracking-tight mb-8">Pengalaman Kerja</h2>
 
-            <div class="space-y-8">
+            <div class="space-y-6">
                 <!-- Diskominfo Gresik -->
-                <div class="bg-slate-900/60 border border-slate-800/90 rounded-xl p-6">
+                <div class="bg-white border border-neutral-200 rounded-xl p-6 shadow-sm">
                     <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-4">
                         <div>
-                            <h3 class="text-lg font-semibold text-white">Web Developer (Magang)</h3>
-                            <p class="text-sm text-indigo-400">Dinas Komunikasi dan Informatika Kabupaten Gresik</p>
+                            <h3 class="text-lg font-semibold text-neutral-900">Web Developer (Magang)</h3>
+                            <p class="text-sm font-medium text-blue-800">Dinas Komunikasi dan Informatika Kabupaten Gresik</p>
                         </div>
-                        <span class="text-xs text-slate-400 whitespace-nowrap">Agustus 2024 – September 2024</span>
+                        <span class="text-xs font-medium text-neutral-500 whitespace-nowrap">Agustus 2024 – September 2024</span>
                     </div>
-                    <ul class="list-disc list-outside ml-4 space-y-2 text-sm text-slate-300 leading-relaxed">
+                    <ul class="list-disc list-outside ml-4 space-y-2 text-sm text-neutral-600 leading-relaxed">
                         <li>Merancang dan menambahkan fitur baru pada website instansi untuk mendukung layanan informasi publik serta kenyamanan akses pengguna.</li>
                         <li>Menangani pengujian sistem, pelacakan bug (debugging), dan penanganan kendala teknis agar operasional aplikasi web tetap berjalan stabil.</li>
                         <li>Melakukan optimasi kecepatan muat halaman serta penyesuaian tampilan responsif agar website tampil baik di perangkat desktop maupun mobile.</li>
@@ -140,15 +140,15 @@
                 </div>
 
                 <!-- Percetakan Albab -->
-                <div class="bg-slate-900/60 border border-slate-800/90 rounded-xl p-6">
+                <div class="bg-white border border-neutral-200 rounded-xl p-6 shadow-sm">
                     <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-4">
                         <div>
-                            <h3 class="text-lg font-semibold text-white">Graphic Designer (Magang)</h3>
-                            <p class="text-sm text-indigo-400">Percetakan Albab</p>
+                            <h3 class="text-lg font-semibold text-neutral-900">Graphic Designer (Magang)</h3>
+                            <p class="text-sm font-medium text-blue-800">Percetakan Albab</p>
                         </div>
-                        <span class="text-xs text-slate-400 whitespace-nowrap">Februari 2021 – April 2021</span>
+                        <span class="text-xs font-medium text-neutral-500 whitespace-nowrap">Februari 2021 – April 2021</span>
                     </div>
-                    <ul class="list-disc list-outside ml-4 space-y-2 text-sm text-slate-300 leading-relaxed">
+                    <ul class="list-disc list-outside ml-4 space-y-2 text-sm text-neutral-600 leading-relaxed">
                         <li>Menyiapkan desain media promosi cetak seperti brosur, spanduk, banner, dan poster menggunakan CorelDRAW serta Adobe Photoshop.</li>
                         <li>Menangani tahap persiapan cetak (pre-press), mulai dari penyesuaian komposisi warna, tata letak, hingga konversi format berkas sesuai standar mesin produksi.</li>
                         <li>Berkoordinasi langsung dengan operator dan teknisi cetak untuk menjaga ketajaman hasil serta kesesuaian spesifikasi pesanan klien.</li>
@@ -159,118 +159,118 @@
         </section>
 
         <!-- PROYEK & HAK CIPTA -->
-        <section id="projects" class="py-16 md:py-20 border-b border-slate-800/80">
+        <section id="projects" class="py-16 md:py-20 border-b border-neutral-200">
             <div class="mb-8">
-                <h2 class="text-2xl font-bold text-white tracking-tight">Proyek &amp; Hak Kekayaan Intelektual</h2>
-                <p class="text-sm text-slate-400 mt-1">Daftar sistem informasi dan aplikasi web yang telah saya bangun dari tahap perancangan hingga pengujian.</p>
+                <h2 class="text-2xl font-bold text-neutral-900 tracking-tight">Proyek &amp; Hak Kekayaan Intelektual</h2>
+                <p class="text-sm text-neutral-500 mt-1">Daftar sistem informasi dan aplikasi web yang telah saya bangun dari tahap perancangan hingga pengujian.</p>
             </div>
 
             <div id="projects-container" class="space-y-8">
-                <p class="text-sm text-slate-400">Memuat data proyek...</p>
+                <p class="text-sm text-neutral-500">Memuat data proyek...</p>
             </div>
         </section>
 
         <!-- KEAHLIAN TEKNIS -->
-        <section id="skills" class="py-16 md:py-20 border-b border-slate-800/80">
-            <h2 class="text-2xl font-bold text-white tracking-tight mb-8">Keahlian Teknis</h2>
+        <section id="skills" class="py-16 md:py-20 border-b border-neutral-200">
+            <h2 class="text-2xl font-bold text-neutral-900 tracking-tight mb-8">Keahlian Teknis</h2>
 
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-                <div class="bg-slate-900/60 border border-slate-800/90 rounded-xl p-5">
-                    <h3 class="text-sm font-semibold text-white mb-3">Pengembangan Web &amp; API</h3>
-                    <div class="flex flex-wrap gap-1.5 text-xs text-slate-300">
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">PHP</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">Python</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">JavaScript</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">HTML &amp; CSS</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">Laravel</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">CodeIgniter</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">Next.js</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">Midtrans API</span>
+                <div class="bg-white border border-neutral-200 rounded-xl p-5 shadow-sm">
+                    <h3 class="text-sm font-semibold text-neutral-900 mb-3">Pengembangan Web &amp; API</h3>
+                    <div class="flex flex-wrap gap-1.5 text-xs text-neutral-700">
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">PHP</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">Python</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">JavaScript</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">HTML &amp; CSS</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">Laravel</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">CodeIgniter</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">Next.js</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">Midtrans API</span>
                     </div>
                 </div>
 
-                <div class="bg-slate-900/60 border border-slate-800/90 rounded-xl p-5">
-                    <h3 class="text-sm font-semibold text-white mb-3">Database &amp; Infrastruktur</h3>
-                    <div class="flex flex-wrap gap-1.5 text-xs text-slate-300">
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">MySQL</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">Docker</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">Git &amp; GitHub</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">Vite</span>
+                <div class="bg-white border border-neutral-200 rounded-xl p-5 shadow-sm">
+                    <h3 class="text-sm font-semibold text-neutral-900 mb-3">Database &amp; Infrastruktur</h3>
+                    <div class="flex flex-wrap gap-1.5 text-xs text-neutral-700">
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">MySQL</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">Docker</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">Git &amp; GitHub</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">Vite</span>
                     </div>
                 </div>
 
-                <div class="bg-slate-900/60 border border-slate-800/90 rounded-xl p-5">
-                    <h3 class="text-sm font-semibold text-white mb-3">Dukungan IT &amp; Operasional</h3>
-                    <div class="flex flex-wrap gap-1.5 text-xs text-slate-300">
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">Troubleshooting &amp; Debugging</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">Pemeliharaan Sistem</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">WordPress &amp; Blogger</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">Microsoft Office</span>
+                <div class="bg-white border border-neutral-200 rounded-xl p-5 shadow-sm">
+                    <h3 class="text-sm font-semibold text-neutral-900 mb-3">Dukungan IT &amp; Operasional</h3>
+                    <div class="flex flex-wrap gap-1.5 text-xs text-neutral-700">
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">Troubleshooting &amp; Debugging</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">Pemeliharaan Sistem</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">WordPress &amp; Blogger</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">Microsoft Office</span>
                     </div>
                 </div>
 
-                <div class="bg-slate-900/60 border border-slate-800/90 rounded-xl p-5">
-                    <h3 class="text-sm font-semibold text-white mb-3">Tools &amp; Desain Visual</h3>
-                    <div class="flex flex-wrap gap-1.5 text-xs text-slate-300">
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">Visual Studio Code</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">Adobe Photoshop</span>
-                        <span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80">CorelDRAW</span>
+                <div class="bg-white border border-neutral-200 rounded-xl p-5 shadow-sm">
+                    <h3 class="text-sm font-semibold text-neutral-900 mb-3">Tools &amp; Desain Visual</h3>
+                    <div class="flex flex-wrap gap-1.5 text-xs text-neutral-700">
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">Visual Studio Code</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">Adobe Photoshop</span>
+                        <span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200">CorelDRAW</span>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- PENDIDIKAN, SERTIFIKASI & ORGANISASI -->
-        <section id="education" class="py-16 md:py-20 border-b border-slate-800/80">
+        <section id="education" class="py-16 md:py-20 border-b border-neutral-200">
             <div class="grid md:grid-cols-2 gap-10">
                 <!-- Pendidikan -->
                 <div>
-                    <h2 class="text-2xl font-bold text-white tracking-tight mb-6">Pendidikan</h2>
+                    <h2 class="text-2xl font-bold text-neutral-900 tracking-tight mb-6">Pendidikan</h2>
                     <div class="space-y-4">
-                        <div class="bg-slate-900/60 border border-slate-800/90 rounded-xl p-5">
+                        <div class="bg-white border border-neutral-200 rounded-xl p-5 shadow-sm">
                             <div class="flex justify-between items-baseline gap-2">
-                                <h3 class="text-base font-semibold text-white">Universitas Pesantren Tinggi Darul Ulum Jombang</h3>
-                                <span class="text-xs text-slate-400 whitespace-nowrap">2022 – 2026</span>
+                                <h3 class="text-base font-semibold text-neutral-900">Universitas Pesantren Tinggi Darul Ulum Jombang</h3>
+                                <span class="text-xs font-medium text-neutral-500 whitespace-nowrap">2022 – 2026</span>
                             </div>
-                            <p class="text-sm text-indigo-400 mt-0.5">S1 Sistem Informasi</p>
-                            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+                            <p class="text-sm font-medium text-blue-800 mt-0.5">S1 Sistem Informasi</p>
+                            <p class="text-xs text-neutral-600 mt-2 leading-relaxed">
                                 Berfokus pada perancangan sistem informasi, administrasi basis data, analisis alur bisnis, serta pengembangan perangkat lunak.
                             </p>
                         </div>
 
-                        <div class="bg-slate-900/60 border border-slate-800/90 rounded-xl p-5">
+                        <div class="bg-white border border-neutral-200 rounded-xl p-5 shadow-sm">
                             <div class="flex justify-between items-baseline gap-2">
-                                <h3 class="text-base font-semibold text-white">SMK Sunan Drajat Lamongan</h3>
-                                <span class="text-xs text-slate-400 whitespace-nowrap">2019 – 2022</span>
+                                <h3 class="text-base font-semibold text-neutral-900">SMK Sunan Drajat Lamongan</h3>
+                                <span class="text-xs font-medium text-neutral-500 whitespace-nowrap">2019 – 2022</span>
                             </div>
-                            <p class="text-sm text-indigo-400 mt-0.5">Jurusan Multimedia</p>
+                            <p class="text-sm font-medium text-blue-800 mt-0.5">Jurusan Multimedia</p>
                         </div>
                     </div>
                 </div>
 
                 <!-- Sertifikasi & Kepanitiaan -->
                 <div>
-                    <h2 class="text-2xl font-bold text-white tracking-tight mb-6">Sertifikasi & Organisasi</h2>
-                    <div class="bg-slate-900/60 border border-slate-800/90 rounded-xl p-5 space-y-4">
+                    <h2 class="text-2xl font-bold text-neutral-900 tracking-tight mb-6">Sertifikasi &amp; Organisasi</h2>
+                    <div class="bg-white border border-neutral-200 rounded-xl p-5 space-y-4 shadow-sm">
                         <div>
-                            <p class="text-sm font-medium text-white">TOEFL ITP Official Score Report (Skor: 317)</p>
-                            <p class="text-xs text-slate-400">Educational Testing Service (ETS) • Mei 2026</p>
+                            <p class="text-sm font-medium text-neutral-900">TOEFL ITP Official Score Report (Skor: 317)</p>
+                            <p class="text-xs text-neutral-500">Educational Testing Service (ETS) • Mei 2026</p>
                         </div>
-                        <div class="border-t border-slate-800/80 pt-3">
-                            <p class="text-sm font-medium text-white">Basic English Online Course for Programmer (Skor: 94/100)</p>
-                            <p class="text-xs text-slate-400">Yureka Education Center (YEC) • Oktober 2026</p>
+                        <div class="border-t border-neutral-200 pt-3">
+                            <p class="text-sm font-medium text-neutral-900">Basic English Online Course for Programmer (Skor: 94/100)</p>
+                            <p class="text-xs text-neutral-500">Yureka Education Center (YEC) • Oktober 2026</p>
                         </div>
-                        <div class="border-t border-slate-800/80 pt-3">
-                            <p class="text-sm font-medium text-white">Sertifikat Pelatihan Aplikasi Perkantoran (Ms. Office) dan Internet</p>
-                            <p class="text-xs text-slate-400">Puskomnet Unipdu • Desember 2023</p>
+                        <div class="border-t border-neutral-200 pt-3">
+                            <p class="text-sm font-medium text-neutral-900">Sertifikat Pelatihan Aplikasi Perkantoran (Ms. Office) dan Internet</p>
+                            <p class="text-xs text-neutral-500">Puskomnet Unipdu • Desember 2023</p>
                         </div>
-                        <div class="border-t border-slate-800/80 pt-3">
-                            <p class="text-sm font-medium text-white">Panitia Saintek Math Olympiad se-Jawa Timur 2025</p>
-                            <p class="text-xs text-slate-400">BEM Fakultas Sains & Teknologi Unipdu • Februari 2025</p>
+                        <div class="border-t border-neutral-200 pt-3">
+                            <p class="text-sm font-medium text-neutral-900">Panitia Saintek Math Olympiad se-Jawa Timur 2025</p>
+                            <p class="text-xs text-neutral-500">BEM Fakultas Sains &amp; Teknologi Unipdu • Februari 2025</p>
                         </div>
-                        <div class="border-t border-slate-800/80 pt-3">
-                            <p class="text-sm font-medium text-white">Panitia ESPORT Competition Season V se-Jatim 2025</p>
-                            <p class="text-xs text-slate-400">BEM Fakultas Sains & Teknologi Unipdu • Februari 2025</p>
+                        <div class="border-t border-neutral-200 pt-3">
+                            <p class="text-sm font-medium text-neutral-900">Panitia ESPORT Competition Season V se-Jatim 2025</p>
+                            <p class="text-xs text-neutral-500">BEM Fakultas Sains &amp; Teknologi Unipdu • Februari 2025</p>
                         </div>
                     </div>
                 </div>
@@ -279,25 +279,25 @@
 
         <!-- KONTAK -->
         <section id="contact" class="py-16 md:py-20">
-            <h2 class="text-2xl font-bold text-white tracking-tight mb-2">Kontak</h2>
-            <p class="text-sm text-slate-400 mb-8">
+            <h2 class="text-2xl font-bold text-neutral-900 tracking-tight mb-2">Kontak</h2>
+            <p class="text-sm text-neutral-600 mb-8">
                 Terbuka untuk peluang kerja di posisi IT Support maupun Web Developer, serta kolaborasi pengembangan sistem. Silakan hubungi saya melalui kontak berikut:
             </p>
 
             <div class="grid sm:grid-cols-3 gap-4">
-                <a href="mailto:alirifqy85@gmail.com" class="bg-slate-900/60 border border-slate-800/90 hover:border-slate-700 rounded-xl p-5 transition">
-                    <p class="text-xs text-slate-400 mb-1">Email</p>
-                    <p class="text-sm font-semibold text-white break-all">alirifqy85@gmail.com</p>
+                <a href="mailto:alirifqy85@gmail.com" class="bg-white border border-neutral-200 hover:border-blue-800/40 hover:shadow-sm rounded-xl p-5 transition">
+                    <p class="text-xs text-neutral-500 mb-1">Email</p>
+                    <p class="text-sm font-semibold text-neutral-900 break-all">alirifqy85@gmail.com</p>
                 </a>
 
-                <a href="https://wa.me/6285712159280" target="_blank" rel="noopener noreferrer" class="bg-slate-900/60 border border-slate-800/90 hover:border-slate-700 rounded-xl p-5 transition">
-                    <p class="text-xs text-slate-400 mb-1">Telepon / WhatsApp</p>
-                    <p class="text-sm font-semibold text-white">(+62) 857-1215-9280</p>
+                <a href="https://wa.me/6285712159280" target="_blank" rel="noopener noreferrer" class="bg-white border border-neutral-200 hover:border-blue-800/40 hover:shadow-sm rounded-xl p-5 transition">
+                    <p class="text-xs text-neutral-500 mb-1">Telepon / WhatsApp</p>
+                    <p class="text-sm font-semibold text-neutral-900">(+62) 857-1215-9280</p>
                 </a>
 
-                <a href="https://github.com/aliridho51" target="_blank" rel="noopener noreferrer" class="bg-slate-900/60 border border-slate-800/90 hover:border-slate-700 rounded-xl p-5 transition">
-                    <p class="text-xs text-slate-400 mb-1">GitHub</p>
-                    <p class="text-sm font-semibold text-white">github.com/aliridho51</p>
+                <a href="https://github.com/aliridho51" target="_blank" rel="noopener noreferrer" class="bg-white border border-neutral-200 hover:border-blue-800/40 hover:shadow-sm rounded-xl p-5 transition">
+                    <p class="text-xs text-neutral-500 mb-1">GitHub</p>
+                    <p class="text-sm font-semibold text-neutral-900">github.com/aliridho51</p>
                 </a>
             </div>
         </section>
@@ -305,7 +305,7 @@
     </main>
 
     <!-- FOOTER -->
-    <footer class="border-t border-slate-900 py-6 text-xs text-slate-500">
+    <footer class="border-t border-neutral-200 bg-white py-6 text-xs text-neutral-500">
         <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-2">
             <p>&copy; 2026 Rifqy Ali Ridho</p>
             <p>Rembang, Indonesia</p>
@@ -338,7 +338,7 @@
 
                 projects.forEach(project => {
                     const techTags = (project.tech || []).map(t =>
-                        `<span class="px-2.5 py-1 rounded bg-slate-800 border border-slate-700/80 text-xs text-slate-300">${t}</span>`
+                        `<span class="px-2.5 py-1 rounded bg-neutral-100 border border-neutral-200 text-xs text-neutral-700">${t}</span>`
                     ).join('');
 
                     const featureList = (project.features || []).map(f =>
@@ -346,47 +346,47 @@
                     ).join('');
 
                     container.innerHTML += `
-                        <div class="bg-slate-900/60 border border-slate-800/90 rounded-xl p-6 md:p-8">
+                        <div class="bg-white border border-neutral-200 rounded-xl p-6 md:p-8 shadow-sm">
                             <div class="grid md:grid-cols-12 gap-8 items-start">
                                 <div class="md:col-span-5">
-                                    <div class="rounded-lg overflow-hidden border border-slate-800 bg-slate-950">
+                                    <div class="rounded-lg overflow-hidden border border-neutral-200 bg-neutral-100">
                                         <img
                                             src="${project.image}"
                                             alt="${project.title}"
                                             class="w-full h-auto object-cover"
                                         >
                                     </div>
-                                    <p class="text-xs text-slate-500 mt-2 text-center">
+                                    <p class="text-xs text-neutral-500 mt-2 text-center">
                                         ${project.caption || project.title}
                                     </p>
                                 </div>
 
                                 <div class="md:col-span-7 space-y-4">
                                     <div>
-                                        <p class="text-xs font-medium text-indigo-400 mb-1">${project.category} • ${project.period || ''}</p>
-                                        <h3 class="text-xl font-bold text-white leading-snug">${project.title}</h3>
+                                        <p class="text-xs font-semibold text-blue-800 mb-1">${project.category} • ${project.period || ''}</p>
+                                        <h3 class="text-xl font-bold text-neutral-900 leading-snug">${project.title}</h3>
                                     </div>
 
-                                    <p class="text-sm text-slate-300 leading-relaxed">
+                                    <p class="text-sm text-neutral-600 leading-relaxed">
                                         ${project.description}
                                     </p>
 
                                     <div>
-                                        <h4 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Fitur Utama</h4>
-                                        <ul class="list-disc list-outside ml-4 space-y-1.5 text-sm text-slate-300 leading-relaxed">
+                                        <h4 class="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-2">Fitur Utama</h4>
+                                        <ul class="list-disc list-outside ml-4 space-y-1.5 text-sm text-neutral-600 leading-relaxed">
                                             ${featureList}
                                         </ul>
                                     </div>
 
                                     <div>
-                                        <h4 class="text-xs font-semibold text-slate-400 uppercase tracking-wider mb-2">Teknologi</h4>
+                                        <h4 class="text-xs font-semibold text-neutral-500 uppercase tracking-wider mb-2">Teknologi</h4>
                                         <div class="flex flex-wrap gap-1.5">
                                             ${techTags}
                                         </div>
                                     </div>
 
                                     <div class="pt-2">
-                                        <a href="${project.githubUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 bg-slate-800 hover:bg-slate-700 text-white text-xs font-medium rounded-lg border border-slate-700 transition">
+                                        <a href="${project.githubUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 bg-neutral-900 hover:bg-neutral-800 text-white text-xs font-medium rounded-lg transition">
                                             <i data-lucide="github" class="w-4 h-4"></i>
                                             <span>Lihat Kode di GitHub</span>
                                         </a>
@@ -401,7 +401,7 @@
             })
             .catch(() => {
                 document.getElementById('projects-container').innerHTML =
-                    '<p class="text-sm text-rose-400">Gagal memuat data proyek.</p>';
+                    '<p class="text-sm text-red-600">Gagal memuat data proyek.</p>';
             });
     </script>
 </body>
